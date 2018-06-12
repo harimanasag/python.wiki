@@ -21,5 +21,21 @@ The program has a string as input and words are stores in dictionary format and 
 Use sets to count the number of vowels in a string (vowels in English are a, e, i, o, u)
 
 **Features**                                                                  
+The program has a string as input and a function to count vowels and a variable set as ("aeiouAEIOU").
 
+**Code along with the output**
+![](https://github.com/harimanasag/python/blob/master/ICP3/documentation/program1b.JPG)
 
+**Objective 3**                                                                              
+Write a simple  program  that parse a Wiki  page mentioned  below  and follow  the instructions: https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India
+Print out the title of the page.                                                                
+Find all the links in the page (‘a’ tag).                                                               
+Find All td and th print them out
+
+**Features**
+Importing libraries, A variable to put link, Parse the source  code  using the Beautiful  Soup  library  and save the parsed code  in a variable and perform respective objectives.
+
+**Installation of requests and bs4:**
+File -> settings -> Project Interpreter -> click on + sign below the settings symbol as shown below.
+
+![](https://github.com/harimanasag/python/blob/master/ICP3/documentation/settings.JPG)
