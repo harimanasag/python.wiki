@@ -46,7 +46,7 @@ Search for bs4 and requests individually and click on install package.
 
 ![](https://github.com/harimanasag/python/blob/master/ICP3/documentation/bs4.JPG)
 
-**Print out the title of the page. **
+**Print out the title of the page**                                                            
 In program, we used soup variable to parse the BeautifulSoup. To print the title of the page predefined methods are used which is **soup.title.string**
 
 ![](https://github.com/harimanasag/python/blob/master/ICP3/documentation/program2%20title.JPG)
