@@ -32,7 +32,7 @@ Print out the title of the page.
 Find all the links in the page (‘a’ tag).                                                               
 Find All td and th print them out.
 
-**Features**
+**Features**                                                                                 
 Importing libraries, A variable to put link, Parse the source  code  using the Beautiful  Soup  library  and save the parsed code  in a variable and perform respective objectives.
 
 **Installation of requests and bs4:**
