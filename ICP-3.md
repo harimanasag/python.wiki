@@ -62,7 +62,7 @@ Please find the screen shot below for the code and output:
 
 
 **Find All td and th print them out**                                                                
-code sniget:
+code sniget:                                                                                   
 `th_list = []
 for rows in soup.find_all('table', class_='wikitable sortable plainrowheaders'):
     rows_1 = rows.find_all('tr')
